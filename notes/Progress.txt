@@ -1,0 +1,104 @@
+BOLTBORN - PROGRESS
+Last updated: 2026-12-08
+
+======================================================================
+WHERE WE STOPPED
+======================================================================
+
+Next question to answer: should Boltborn be 3D (camera behind the hero,
+like Sonic Dash / Subway Surfers) or 2D (side-scrolling, like Jetpack
+Joyride)?
+  - 3D: more impressive, fits the original idea, costs more art and work.
+  - 2D: faster and cheaper to build, easier to make look polished.
+
+Before tomorrow's session (if not done yet):
+  1. Close Claude Code.
+  2. Rename the folder C:\games\SpeedForce to C:\games\Boltborn.
+  3. Open Claude Code inside C:\games\Boltborn.
+
+
+======================================================================
+DECISIONS MADE
+======================================================================
+
+Concept
+  - Mobile runner game in the style of Sonic Dash / Subway Surfers.
+  - The hero runs at high speed, saves people, and stops thieves.
+  - Each level ends with a villain boss; each saga ends with a race
+    against a rival evil speedster.
+  - Finishing a saga unlocks a new playable speedster.
+
+Legal / originality
+  - No DC or CW characters, names, or storylines (The Flash, Reverse-Flash,
+    Zoom, Central City, Speed Force, etc.). An original universe inspired
+    by the CW show The Flash.
+  - Super-speed powers are fine to use; only DC's names for them are
+    replaced with our own.
+
+Title
+  - BOLTBORN (locked in). Saga names are used as subtitles:
+    Boltborn: The Fall, Boltborn: The Echo, ... Boltborn: The Speed Emperor.
+  - Checked: no game, app, or trademark uses "Boltborn" (the only match
+    is "Boltborn Blitz", a temporary Genshin Impact event stage).
+  - Rejected: SpeedForce (DC term), Speedborn (an existing PC parkour game,
+    Feb 2025), Surge Runner (taken), Lightbreak (an existing Epic game).
+  - TO DO BEFORE LAUNCH: official trademark check (USPTO, WIPO, local office).
+
+Story (full version: notes/story-draft-v1.txt)
+  - World: Vantage City, built on a fault line over "the Vein" (sleeping
+    energy). The meteor plus the Vein create "the Surge" (speedster energy).
+  - Hero: Kai Navarro, 26, firefighter, orange-gold lightning. Powers come
+    from a meteor fragment reacting with Vein energy in a burning lab.
+    (Lab chemicals were dropped because they're too close to The Flash's origin.)
+  - Saga 1 "The Fall": meteor-powered villains; the rival is Overdrive (Victor
+    Hale, CEO of Halcyon Labs, toxic green lightning).
+  - Saga 2 "The Echo": Ryan Cole, 29, engineer, becomes Kai's ally and a
+    playable hero (teal lightning, time powers). The rival is Dark Ryan (Ryan
+    from a destroyed timeline, violet-black lightning).
+  - Saga 3+: the Sender, who sent the meteor.
+  - Saga 5 "The Speed Emperor": the Sender's title is "the Speed Emperor".
+
+Kai's ability path (approved)
+  Prologue: run, change lanes, jump, slide (tutorial)
+  Saga 1:   Wall Run, Sonic Push, Speed Vision, Cyclone Spin, Supersonic Sprint
+            (+ passives: Snatch, Rapid Heal)
+  Saga 2:   Phasing, Water Dash (AUTOMATIC: no button), Bolt Throw,
+            Sonic Strike, Breach Run
+  Saga 3:   Mirage Step, Time Dash, Surge Shield, Air Pull,
+            SURGE MODE (big milestone: tapping the Vein, our version of the
+            Speed Force)
+  Later:    Lightbreak (faster than light), Mass Strike (ultimate finisher)
+  Removed:  Zero Second (it overlaps with Speed Vision)
+
+  Ryan's abilities: Rewind, Echo Clone, Time Freeze, Quick Mind, Speed Share
+  Rivals' abilities: Speed Drain, The Fracture (corrupted energy)
+
+Controls idea (not final)
+  - Always available: run, swipe to change lanes, jump, slide.
+  - 1 special button that changes with each level's unlocked ability.
+  - Surge Mode is the main power-up, filled by rescues and catching thieves.
+
+
+======================================================================
+STILL OPEN
+======================================================================
+
+  [ ] 3D or 2D (next question)
+  [ ] Hero codenames for Kai and Ryan
+  [ ] Final names for the city, the energy, and the characters marked (placeholder)
+  [ ] Should Ryan unlock partway through Saga 2, or only once it's finished?
+  [ ] Review the story: which part do you like least or want to change?
+  [ ] Any villains to replace with new ideas?
+  [ ] Game engine (Unity or Godot), scope of version 1 (suggestion: 1 saga),
+      art and audio plan, monetization
+  [ ] Official trademark check for "Boltborn"
+
+
+======================================================================
+REPO
+======================================================================
+
+  GitHub: https://github.com/MedMh/Boltborn (personal account MedMh)
+  The remote is set to https://MedMh@github.com/MedMh/Boltborn.git so pushes
+  use the MedMh login.
+  Pushed so far: notes/story-draft-v1.txt
