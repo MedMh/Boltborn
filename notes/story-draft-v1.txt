@@ -1,0 +1,140 @@
+BOLTBORN - STORY DRAFT v1
+Date: 2026-12-08
+
+Firefighter Kai becomes a speedster when a meteor strikes his city, then teams up with engineer Ryan against rival speedsters across sagas. This is the story for a mobile runner game: each saga is a story arc of 5 levels, each level ends in a boss, and each saga ends in a race against an evil speedster.
+
+The universe is original and inspired by the CW show The Flash; it uses no DC characters, names or storylines. The game title is Boltborn, and each saga's name is used as a subtitle (Boltborn: The Fall, Boltborn: The Echo, and so on). Every name marked (placeholder) can change.
+
+
+======================================================================
+THE WORLD
+======================================================================
+
+Vantage City (placeholder) is a modern coastal city built over an old fault line. Under it runs the Vein, a river of raw kinetic energy that has slept for centuries; almost no one knows it is there.
+
+When the Vein mixes with the meteor's power it creates the Surge (placeholder), the energy that gives speedsters their abilities. Each speedster's lightning has its own color, and the color reflects who they are.
+
+
+======================================================================
+PROLOGUE: THE NIGHT THE SKY FELL
+======================================================================
+
+Kai Navarro (placeholder surname), 26, is a firefighter at Station 9 who always goes back in for one more person. His partner and best friend, Danny Reyes, warns him that one day he won't come back out.
+
+One night a meteor slams into Vantage City. The impact cracks open the old fault line, glowing energy rises from below, and meteor fragments scatter across the city.
+
+Station 9 is called to Halcyon Labs, which is on fire. Kai goes in alone for trapped scientists. In the lab's core, a meteor fragment sits above a split in the floor where the Vein's energy is rising; the two react and explode.
+
+Kai wakes three weeks later in hospital. His heart beats 400 times a minute, and orange-gold lightning crackles around him whenever he moves.
+
+Gameplay: the prologue is the tutorial. The player runs the burning-lab rescue with basic controls, and it ends in the explosion.
+
+
+======================================================================
+SAGA 1: THE FALL
+======================================================================
+
+Saga 1 ends with Kai defeating Victor Hale, the speedster Overdrive, and unlocking him as a playable character. Its theme is learning to be a hero: even at super speed, Kai can't save everyone.
+
+Everyone who touched a meteor fragment that night gained powers, and most use them for crime. With Dr. Lena Osei (placeholder), a Halcyon scientist he saved from the fire, Kai hunts the fragments.
+
+Level 1 - Gridlock
+  Story:   A gang leader who magnetizes cars and turns traffic into a weapon.
+  Unlocks: Wall Run - escape pileups by running up buildings.
+
+Level 2 - Gale
+  Story:   A storm-chasing meteorologist who controls wind and robs armored trucks in storms she creates.
+  Unlocks: Sonic Push - a shockwave that blasts obstacles away.
+
+Level 3 - Mirage
+  Story:   A thief who creates illusions, including fake versions of the road ahead.
+  Unlocks: Speed Vision - the world slows so Kai sees what's real.
+
+Level 4 - Cinder
+  Story:   Danny, Kai's partner. He touched a fragment while searching for Kai in the fire and is burning from the inside.
+  Unlocks: Cyclone Spin - a whirlwind from spinning arms that puts out the flames. Kai saves Danny instead of defeating him.
+
+Level 5 (finale) - Overdrive
+  Story:   Victor Hale, CEO of Halcyon Labs.
+  Unlocks: Supersonic Sprint - breaking the sound barrier.
+
+Twist: The fire at Halcyon was no accident. Hale had tracked the meteor for years, knew where it would land, and built his lab on the fault line to be ready. He absorbed the largest fragment and became Overdrive, with toxic green lightning. He wants every fragment so he can be the only speedster; the villains Kai fought were his test subjects.
+
+Finale: A race across the city, from the docks to the highways to the top of Halcyon Tower, ending at the fault line. Kai wins and Hale's fragment is destroyed.
+
+Reveal: Hale's research shows the meteor's path was calculated before it was ever spotted in space, as if someone sent it. His notes end with one line: "The Sender is watching."
+
+Unlocked: Overdrive, a power-focused, aggressive speedster with his own ability set.
+
+
+======================================================================
+SAGA 2: THE ECHO
+======================================================================
+
+Saga 2 brings in Ryan, Kai's ally and the second playable hero, and ends with Ryan defeating Dark Ryan, his evil self from another timeline. Its theme is who you could have been: every choice creates a different version of you.
+
+Ryan Cole (placeholder surname), 29, is an engineer at Northlight Systems (placeholder). He has spent 6 years building a faster-than-light communication device. After Halcyon collapses, his company quietly buys a seized meteor fragment to power it.
+
+On the first test, the device receives a message in Ryan's own voice: "Run. Now." He runs, and the device explodes. The blast fuses him with the fragment's energy; he becomes a speedster with teal lightning who can feel time.
+
+The explosion also tears open a door between timelines. Through it comes Dark Ryan, from a timeline where Vantage City was destroyed. He wears the remains of the same suit, his lightning is violet-black, and his face carries scars from everything Ryan never lived through.
+
+Kai and Ryan team up. Ryan becomes playable partway through the saga, with time abilities: Rewind (undo a mistake), Echo Clone (a copy that runs ahead) and Time Freeze. Kai unlocks Phasing (running through solid objects) and Time Dash.
+
+Level 1 - Echo Gridlock
+  Dark Ryan pulls alternate versions of old villains through the door, starting with a Gridlock who won in his own world.
+
+Level 2 - Riptide
+  A new villain from a flooded timeline who controls water.
+
+Level 3 - Static
+  An alternate Lena Osei who became a villain in her timeline.
+
+Level 4 - Remnant
+  A huge creature built from debris of destroyed timelines.
+
+Level 5 (finale) - Dark Ryan
+  A race through collapsing timelines, where the city switches between versions of itself mid-run.
+
+Twist: The "Run. Now." message came from Dark Ryan, not Ryan's future self. Dark Ryan needed Ryan to survive the explosion, because only Ryan's speed could hold the door between timelines open.
+
+Finale: Ryan wins by making the choice Dark Ryan never made: he saves Kai instead of chasing the win. Dark Ryan is pulled back into the broken timeline, saying: "You think I'm the worst version of you? Wait until you meet the one who sent the meteor."
+
+Unlocked: Dark Ryan as a playable speedster.
+
+
+======================================================================
+SAGA 3 AND BEYOND: THE SENDER
+======================================================================
+
+The real enemy is the Sender, a being or speedster from a timeline where the Surge consumed the whole world. They sent the meteor to create speedsters; whether to build an army, find a successor or harvest their energy stays a mystery.
+
+- Saga 3: The Sender's agents arrive, and Kai learns time travel.
+- Saga 4: A journey into the Vein itself, the source of all speed.
+- Saga 5: The Speed Emperor. Kai faces the Sender, who calls themselves "the Speed Emperor": the being who rules all speed across every timeline. Their true identity could be a major twist.
+
+
+======================================================================
+CHARACTERS
+======================================================================
+
+Character                 | Role                                          | Lightning    | Playable from
+--------------------------|-----------------------------------------------|--------------|-------------------------
+Kai Navarro               | Main hero, firefighter                        | Orange-gold  | Start
+Overdrive (Victor Hale)   | Saga 1 rival speedster                        | Toxic green  | End of Saga 1
+Ryan Cole                 | Hero, Kai's ally, engineer                    | Teal         | Partway through Saga 2
+Dark Ryan                 | Saga 2 rival, Ryan from a destroyed timeline  | Violet-black | End of Saga 2
+Danny Reyes (Cinder)      | Kai's firefighter partner, possible future hero | Fire       | Possible later saga
+Dr. Lena Osei             | Team scientist                                | None         | Not playable
+
+
+======================================================================
+OPEN QUESTIONS
+======================================================================
+
+[x] Game title: Boltborn (still to do before launch: check the official trademark databases - USPTO, WIPO, and the local office)
+[ ] Final names for the city, the energy and the characters marked (placeholder)
+[ ] Hero codenames for Kai and Ryan
+[ ] Does the emotional core work: Kai saving Danny, and Ryan facing his darker self?
+[ ] Any villains to replace with new ideas?
+[ ] Should Ryan unlock partway through Saga 2, or only once Saga 2 is finished?
