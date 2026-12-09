@@ -5,11 +5,13 @@ Last updated: 2026-12-09
 WHERE WE STOPPED
 ======================================================================
 
-Next question to answer: should Boltborn be 3D (camera behind the hero,
-like Sonic Dash / Subway Surfers) or 2D (side-scrolling, like Jetpack
-Joyride)?
-  - 3D: more impressive, fits the original idea, costs more art and work.
-  - 2D: faster and cheaper to build, easier to make look polished.
+Decided 2026-12-09: Boltborn is 3D (camera behind the hero, like
+Sonic Dash / Subway Surfers).
+
+Decided 2026-12-09: the engine is Unity.
+
+Next question to answer: scope of version 1 (suggestion: the Prologue
+plus Saga 1, i.e. the tutorial and 5 levels).
 
 Before tomorrow's session (if not done yet):
   1. Close Claude Code.
@@ -98,13 +100,14 @@ Obstacle types and the abilities that clear them (decided 2026-12-09)
 STILL OPEN
 ======================================================================
 
-  [ ] 3D or 2D (next question)
+  [x] 3D or 2D: 3D, camera behind the hero (2026-12-09)
   [ ] Hero codenames for Kai and Ryan
   [ ] Final names for the city, the energy, and the characters marked (placeholder)
   [ ] Should Ryan unlock partway through Saga 2, or only once it's finished?
   [ ] Review the story: which part do you like least or want to change?
   [ ] Any villains to replace with new ideas?
-  [ ] Game engine (Unity or Godot), scope of version 1 (suggestion: 1 saga),
+  [x] Game engine: Unity (2026-12-09)
+  [ ] Scope of version 1 (suggestion: 1 saga) - next question,
       art and audio plan, monetization
   [ ] Official trademark check for "Boltborn"
 
