@@ -10,8 +10,12 @@ Sonic Dash / Subway Surfers).
 
 Decided 2026-12-09: the engine is Unity.
 
-Next question to answer: scope of version 1 (suggestion: the Prologue
-plus Saga 1, i.e. the tutorial and 5 levels).
+Decided 2026-12-09: version 1 is the Prologue (tutorial: running
+through the burning lab at normal speed, basic controls only) plus Saga 1 (5 levels,
+Kai's first 5 abilities, and the final race against Overdrive).
+
+Next step: rename the folder to C:\games\Boltborn (see below), then
+create the Unity project.
 
 Before tomorrow's session (if not done yet):
   1. Close Claude Code.
@@ -107,8 +111,10 @@ STILL OPEN
   [ ] Review the story: which part do you like least or want to change?
   [ ] Any villains to replace with new ideas?
   [x] Game engine: Unity (2026-12-09)
-  [ ] Scope of version 1 (suggestion: 1 saga) - next question,
-      art and audio plan, monetization
+  [x] Scope of version 1: Prologue + Saga 1 (2026-12-09)
+  [ ] Art and audio plan, monetization
+  [x] Prologue speed: normal speed, since Kai isn't a speedster yet;
+      super speed starts in Saga 1, Level 1 (2026-12-09)
   [ ] Official trademark check for "Boltborn"
 
 
