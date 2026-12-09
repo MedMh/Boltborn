@@ -1,5 +1,5 @@
 BOLTBORN - PROGRESS
-Last updated: 2026-12-08
+Last updated: 2026-12-09
 
 ======================================================================
 WHERE WE STOPPED
@@ -21,12 +21,19 @@ Before tomorrow's session (if not done yet):
 DECISIONS MADE
 ======================================================================
 
-Concept
+Concept (updated 2026-12-09: speed and reflexes only)
   - Mobile runner game in the style of Sonic Dash / Subway Surfers.
-  - The hero runs at high speed, saves people, and stops thieves.
-  - Each level ends with a villain boss; each saga ends with a race
-    against a rival evil speedster.
+  - Gameplay is pure speed and reflexes: the hero runs nonstop at super
+    speed and dodges obstacles. No rescuing people or catching thieves.
+  - Finishing a level unlocks Kai's next ability (one per level, from the
+    ability path below).
+  - No boss fights. Each level's villain appears only in the story
+    (cutscenes between levels) and in the level's theme and obstacles,
+    e.g. Gridlock = traffic pileups, Gale = wind storms.
+  - Each saga still ends with a race against the rival speedster
+    (a run, not a fight). Confirmed 2026-12-09.
   - Finishing a saga unlocks a new playable speedster.
+  - The story itself is unchanged.
 
 Legal / originality
   - No DC or CW characters, names, or storylines (The Flash, Reverse-Flash,
@@ -61,14 +68,16 @@ Story (full version: notes/story-draft-v1.txt)
 Kai's ability path (approved)
   Prologue: run, change lanes, jump, slide (tutorial)
   Saga 1:   Wall Run, Sonic Push, Speed Vision, Cyclone Spin, Supersonic Sprint
-            (+ passives: Snatch, Rapid Heal)
+            (+ passive: Rapid Heal)
   Saga 2:   Phasing, Water Dash (AUTOMATIC: no button), Bolt Throw,
             Sonic Strike, Breach Run
   Saga 3:   Mirage Step, Time Dash, Surge Shield, Air Pull,
             SURGE MODE (big milestone: tapping the Vein, our version of the
             Speed Force)
-  Later:    Lightbreak (faster than light), Mass Strike (ultimate finisher)
+  Later:    Lightbreak (faster than light)
   Removed:  Zero Second (it overlaps with Speed Vision)
+            Snatch, Mass Strike (no enemies or thieves to use them on,
+            removed 2026-12-09)
 
   Ryan's abilities: Rewind, Echo Clone, Time Freeze, Quick Mind, Speed Share
   Rivals' abilities: Speed Drain, The Fracture (corrupted energy)
@@ -76,7 +85,13 @@ Kai's ability path (approved)
 Controls idea (not final)
   - Always available: run, swipe to change lanes, jump, slide.
   - 1 special button that changes with each level's unlocked ability.
-  - Surge Mode is the main power-up, filled by rescues and catching thieves.
+  - Surge Mode is NOT a meter power-up anymore. It stays where it is in
+    the ability path, as the last level's unlock of Saga 3: Kai's
+    strongest ability.
+
+Obstacle types and the abilities that clear them (decided 2026-12-09)
+  - Flying obstacles: Bolt Throw, Cyclone Spin.
+  - Ground obstacles: Sonic Strike (the "sonic punch").
 
 
 ======================================================================

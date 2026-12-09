@@ -1,7 +1,7 @@
 BOLTBORN - STORY DRAFT v1
 Date: 2026-12-08
 
-Firefighter Kai becomes a speedster when a meteor strikes his city, then teams up with engineer Ryan against rival speedsters across sagas. This is the story for a mobile runner game: each saga is a story arc of 5 levels, each level ends in a boss, and each saga ends in a race against an evil speedster.
+Firefighter Kai becomes a speedster when a meteor strikes his city, then teams up with engineer Ryan against rival speedsters across sagas. This is the story for a mobile runner game: each saga is a story arc of 5 levels, each level unlocks a new ability, and each saga ends in a race against an evil speedster. Gameplay is pure running and dodging obstacles; the villains appear in the story and in each level's theme, not as boss fights.
 
 The universe is original and inspired by the CW show The Flash; it uses no DC characters, names or storylines. The game title is Boltborn, and each saga's name is used as a subtitle (Boltborn: The Fall, Boltborn: The Echo, and so on). Every name marked (placeholder) can change.
 
